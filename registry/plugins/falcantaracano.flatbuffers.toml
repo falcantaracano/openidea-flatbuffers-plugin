@@ -1,0 +1,6 @@
+repository = "https://github.com/falcantaracano/openidea-flatbuffers-plugin"
+
+[[versions]]
+version = "1.0.0"
+package = "https://github.com/falcantaracano/openidea-flatbuffers-plugin/releases/download/v1.0.0/falcantaracano.flatbuffers-1.0.0.oiplugin"
+sha256 = "<SHA-256 of the .oiplugin file>"

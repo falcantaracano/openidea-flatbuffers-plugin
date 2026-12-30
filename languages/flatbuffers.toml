@@ -1,0 +1,10 @@
+id = "flatbuffers"
+name = "FlatBuffers"
+extensions = ["fbs"]
+line-comment = "//"
+block-comment = ["/*", "*/"]
+indent = { tab-size = 2, insert-spaces = true }
+
+[[language-servers]]
+name = "flatbuffers-language-server"
+command = "flatbuffers-language-server"

@@ -1,0 +1,24 @@
+id = "falcantaracano.flatbuffers"
+name = "FlatBuffers"
+version = "1.0.0"
+description = "Highlighting, structure view, folding and language server support for FlatBuffers schemas (.fbs)."
+authors = ["falcantaracano"]
+homepage = "https://github.com/falcantaracano/openidea-flatbuffers-plugin"
+license = "Apache-2.0"
+change-notes = "1.0.0 - First release."
+categories = ["languages"]
+engines.openidea = "^1.8"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:flatbuffers"]
+
+[capabilities]
+optional = ["process:flatbuffers-language-server"]
+
+[[contributes.languages]]
+path = "languages/flatbuffers.toml"
+
+[[contributes.fileIcons]]
+id = "fbs"
+patterns = ["*.fbs"]
+icon = "icons/flatbuffers.svg"
+iconDark = "icons/flatbuffers_dark.svg"
